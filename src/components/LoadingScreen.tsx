@@ -213,39 +213,6 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ theme, onComplete 
           />
         </motion.svg>
       </div>
-
-      {/* Minimal Identity & Hairline Progress */}
-      <motion.div
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.2, duration: 0.45, ease: EASE_OUT_EXPO }}
-        className="mt-5 flex flex-col items-center gap-3"
-      >
-        <span
-          className={`text-xs font-mono font-medium tracking-[0.26em] uppercase ${
-            isLight ? 'text-slate-700' : 'text-slate-300'
-          }`}
-        >
-          Vasu Rachhadiya
-        </span>
-
-        <div
-          className={`w-28 h-[2px] rounded-full overflow-hidden ${
-            isLight ? 'bg-slate-200' : 'bg-slate-800/90'
-          }`}
-        >
-          <motion.div
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{
-              duration: prefersReducedMotion ? 0.2 : 1.15,
-              ease: [0.4, 0, 0.2, 1]
-            }}
-            style={{ transformOrigin: 'left' }}
-            className="h-full w-full rounded-full bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400"
-          />
-        </div>
-      </motion.div>
     </motion.div>
   );
 };
